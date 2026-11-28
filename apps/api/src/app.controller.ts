@@ -9,4 +9,14 @@ export class AppController {
   getHello(): string {
     return this.appService.getHello();
   }
+
+  @Get('health')
+  health() {
+    return {
+      status: 'ok',
+      application: 'AMIT 2.0',
+      service: 'Backend API',
+      version: '0.1.0',
+    };
+  }
 }
